@@ -198,7 +198,7 @@ button:disabled {
 .card-preview {
   position: relative;
   width: min(100%, 420px);
-  border-radius: 18px;
+  border-radius: 28px;
   overflow: hidden;
   border: 1px solid rgba(195, 244, 255, 0.25);
   background: rgba(4, 12, 20, 0.5);
@@ -209,6 +209,7 @@ button:disabled {
   display: block;
   width: 100%;
   height: auto;
+  border-radius: inherit;
 }
 
 .card-text {
